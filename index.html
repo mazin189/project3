@@ -1,0 +1,1116 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/all.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+@media (max-width: 576px) {
+.row-gap-custom{
+gap: 25px !important;
+}
+}
+.threebuttons:hover{
+background-color: #000000a0 !important;
+}
+.carousel-indicators{
+bottom: -16.5px;
+}
+.urban-bite-brand {
+background: linear-gradient(to right, orange, gold);
+background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+.accordion-button:focus {
+background-color: #F5F5DC;
+  box-shadow: 0 0 5px 0px #F5F5DC; 
+}
+.ms-6{
+margin-left: 6rem !important;
+}
+body.modal-open {
+padding-right: 0 !important;
+}
+.fixed-right{
+position: fixed;
+top: 50%;
+right: 0;
+transform: translateY(-50%);
+}
+.dropdownmenu1 li a:focus{
+background-color: #5d4037;
+}
+ .afocus:focus{
+  outline: 2px solid #FFB74D;
+  outline-offset: 2px;
+}
+.card-shadow{
+box-shadow: 0 3px 15px 0 rgba(0, 0, 0, 0.7);
+}
+.card-after{
+position: relative;
+}
+.card-after::after{
+position: absolute;
+content: "";
+top: 0;
+left: 0;
+width: 0;
+height: 0;
+background-color: #5d4037;
+opacity: 0;
+transition: 1.4s;
+pointer-events: none;
+}
+.card-after:hover::after{
+width: 100%;
+height: 100%;
+opacity: 0.17;
+}
+.card-after::before{
+position: absolute;
+content: "";
+bottom: 0;
+right: 0;
+width: 0;
+height: 0;
+background-color: #5d4037;
+opacity: 0;
+transition: 1.4s;
+pointer-events: none;
+}
+.card-after:hover::before{
+width: 100%;
+height: 100%;
+opacity: 0.177;
+}
+.div-thanks:hover{
+transform: scale(0.92);
+transition: 0.7s;
+}
+.div-thanks:hover .movingdiv-thanks{
+margin-top: 13px;
+transition: 0.5s;
+}
+.card-hover:hover img{
+transform: scale(1.05);
+transition: 0.7s;
+}
+.div-img-hover1{
+overflow: hidden;
+clip-path: polygon(0 0, 97.5% 0%, 97.5% 100%, 21% 100%);
+}
+.div-img-hover2{
+overflow: hidden;
+clip-path: polygon(2.5% 0, 100% 0%, 76% 100%, 2.5% 100%);
+}
+@media (max-width: 767px) {
+.div-img-hover1{
+clip-path: none;
+}
+.div-img-hover2{
+clip-path: none;
+}
+.div-img-hover1{
+order: 1;
+}
+.div-img-hover2{
+order: 1;
+}
+.ordered-div{
+order: 2;
+}
+}
+.progressbars{
+transition: 3s;
+}
+.container-4icons{
+width: 70%;
+margin: auto;
+}
+.allcard-hover:hover{
+transform: scale(1.015);
+background-color: #f5f5f5;
+}
+</style>
+</head>
+<body>
+
+
+<div style="background-color: #EDE0D4;">
+   <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark">
+
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center px-3 p-md-0 p-lg-0" href="#">
+      <img src="images/cafelogo.png" alt="#" width="70" height="70" class="me-2" style="object-fit: cover; border-radius: 40%;">
+       <span class="urban-bite-brand fw-bold fs-3 mb-1 px-4 p-md-0 p-lg-0 ms-2">Latte Lane</span>
+       <span class="border-end ms-4 d-none d-lg-block" style="height:80px;"></span>
+    </a>
+    <button class="navbar-toggler focus-ring-light" style="padding-left: 120px; color: white !important;" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link text-white rounded-1 me-3 afocus" aria-current="page" href="#">  <span style="color: rgb(196, 186, 186);">H</span>OME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white rounded-1 me-3 afocus" href="#">ABOUT US</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white rounded-1 me-3 afocus" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <span style="color: darkgoldenrod;">M</span>ENU
+          </a>
+          <ul class="dropdown-menu dropdownmenu1">
+            <li><a class="dropdown-item" href="#">☕Coffee</a></li>
+            <li><a class="dropdown-item" href="#">🧊Cold Drinks</a></li>
+            <li><a class="dropdown-item" href="#">🍵Tea</a></li>
+            <li><a class="dropdown-item" href="#">🥐Bakery</a></li>
+            <li><a class="dropdown-item" href="#">🍰Desserts</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">⭐Specials</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white rounded-1 afocus" href="#">CONTACT US</a>
+        </li>
+      </ul>
+      <form class="d-flex align-items-center" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn rounded-3 me-2" type="submit" style="background-color: #F5F5DC;">Search</button>
+        <button class="btn rounded-3 btn-dark btn-outline-warning" style="white-space: nowrap;" type="button" data-bs-toggle="modal" data-bs-target="#myModal1">Log in</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+
+
+
+
+
+  
+
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/letsgo.jpeg" class="d-block w-100 vh-100" alt="#">
+      
+      <div class="carousel-caption d-md-block border" style="background: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.3));">
+        <h5 style="color: #FFF8E1;">Welcome to Latte Lane</h5>
+        <p>Start your day with the perfect cup of coffee.</p>
+        <button class="btn rounded-3 btn-dark btn-outline-warning">View Menu</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/cafe2.webp" class="d-block w-100 vh-100" alt="#">
+      <div class="carousel-caption d-md-block border" style="background: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.3));">
+        <h5 style="color: #FFF8E1;">Brewed to Perfection</h5>
+        <p>Discover rich flavors from freshly roasted beans.</p>
+        <button class="btn rounded-3 btn-dark btn-outline-warning">Order Now</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/letsgo2.jpg" class="d-block w-100 vh-100" alt="#">
+      <div class="carousel-caption d-md-block border" style="background: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.3));">
+        <h5 style="color: #FFF8E1;">Vibes, Warm Moments</h5>
+        <p>Enjoy your coffee in a relaxing and friendly atmosphere.</p>
+        <button class="btn rounded-3 btn-dark btn-outline-warning">Book a Table</button>
+      </div>
+    </div>
+      <div class="carousel-item">
+      <img src="images/cafe4.avif" class="d-block w-100 vh-100" alt="#">
+      <div class="carousel-caption d-md-block border" style="background: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.3));">
+        <h5 style="color: #FFF8E1;">More Than Just Coffee</h5>
+        <p>Fresh pastries, sweet desserts, and special combos daily.</p>
+        <button class="btn rounded-3 btn-dark btn-outline-warning">See Offers</button>
+      </div>
+    </div>
+  </div>
+   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon d-none d-md-block" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon ms-6" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+     <div class="gap-3 d-flex flex-column ms-auto me-1 fixed-right"> 
+    <i style="background-color: #4E342E; color: #FFD54F;" class="fab fa-facebook-f d-flex p-1 rounded-1 fs-3 mb-1 justify-content-center align-items-center"></i> 
+    <i style="background-color: #4E342E; color: #FFD54F;" class="fab fa-twitter p-1 rounded-1 fs-3 mb-1"></i> 
+    <i style="background-color: #4E342E; color: #FFD54F;" class="fab fa-whatsapp p-1 rounded-1 fs-3 mb-1"></i>
+     <i style="background-color: #4E342E; color: #FFD54F;" class="fab fa-instagram p-1 rounded-1 fs-3 mb-1"></i>
+      <i style="background-color: #4E342E; color: #FFD54F;" class="fab fa-linkedin-in p-1 rounded-1 fs-3 mb-1"></i>
+     </div> 
+  </button>
+</div>
+
+<div>
+  <div class="pt-4 ps-3 pb-3 rounded-2" style="background-color: #4e342e;">
+    <h2 style="color: #FFF8E1;">Welcome to CoffeeExpress</h2> 
+    <p style="color: #E0E0E0;">Freshly brewed coffee, crafted just for you. A cozy space to work, relax, or catch up with friends. From the rich aroma of our espresso to the smooth taste of our lattes, every cup is made with passion. Whether you're starting your morning, taking a break, or ending the day, our café is your perfect spot to feel at home.</p> 
+    <a href="#">
+      <button class="btn text-dark" style="background-color: #FFB74D;">Visit Us Today</button>
+    </a>
+  </div>
+</div>
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+  <div class="p-5 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 pt-2 pb-2 fw-bold display-5 fst-italic" style="color: #FFF8E1;">Where Every Cup Tells a Story</h1>
+  </div>
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+
+
+<div class="accordion accordion-flush rounded-3" id="accordionFlushExample">
+  <div class="accordion-item rounded-3">
+    <h2 class="accordion-header rounded-3">
+      <button style="color: #ab3b2a;" class="accordion-button collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Our Story 
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse " data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body " style="color: #FFB74D;">From the very first cup, our passion has been to serve freshly brewed coffee with warmth and care.</div>
+    </div>
+  </div>
+  <div class="accordion-item rounded-3">
+    <h2 class="accordion-header rounded-3">
+      <button style="color: #ab3b2a;" class="accordion-button collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Our Menu
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse " data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body " style="color: #FFB74D;">Discover our wide range of freshly brewed coffees, teas, smoothies, and homemade pastries.</div>
+    </div>
+  </div>
+  <div class="accordion-item rounded-3">
+    <h2 class="accordion-header rounded-3">
+      <button style="color: #ab3b2a;" class="accordion-button collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Special Offers
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse " data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body" style="color: #FFB74D;">Enjoy exclusive weekly deals – free pastry with any large coffee on Mondays, and student discounts all week!</div>
+    </div> 
+  </div>
+</div>
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+
+
+ <div class="p-4 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 fw-bold display-6 fst-italic" style="color: #FFF8E1;">Translate From Arabic To English</h1>
+  </div>
+
+
+
+
+
+
+
+<div>
+  <div class="pt-3 ps-3 pb-1 rounded-3" style="background: linear-gradient(135deg, #9e8f8f, #b3a5a5, #d6cfcf);">
+    <h2 class="text-light">Write And Translate <span style="color: #FFB74D;">Press Here</span></h2> 
+      <button style="background-color: #F5F5DC;" class="btn text-dark mb-3 copybtn1" type="button" data-bs-toggle="modal" data-bs-target="#myModal2">Copy</button>
+      <button class="btn rounded-pill py-0 px-4 copiedbtn1 ms-5" style="display: none; margin-top: -10px; background-color: #FFB74D;">Copied!</button>
+      <form action="/action_page.php" class="pe-3">
+  <textarea id="w3review" name="w3review" rows="4" cols="50" class="pt-3 form-control mt-3">     Translate:</textarea>
+  <br>
+</form>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+
+<div class="p-4 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 fw-bold display-6 fst-italic" style="color: #FFF8E1;">Translate From Arabic To Frensh</h1>
+  </div>
+
+
+
+
+
+
+<div>
+  <div class="pt-3 ps-3 pb-1 rounded-3" style="background: linear-gradient(135deg, #9e8f8f, #b3a5a5, #d6cfcf);">
+    <h2 class="text-light">Write And Translate <span style="color: #FFB74D;">Press Here</span></h2> 
+        <button style="background-color: #F5F5DC;" class="btn text-dark mb-3 copybtn2" type="button" data-bs-toggle="modal" data-bs-target="#myModal2">Copy</button>
+      <button class="btn rounded-pill py-0 px-4 copiedbtn2 ms-5" style="display: none; background-color: #FFB74D; margin-top: -10px;">Copied!</button>
+      <form action="/action_page.php" class="pe-3">
+  <textarea id="w3review" name="w3review" rows="4" cols="50" class="pt-3 form-control mt-3">     Translate:</textarea>
+  <br>
+</form>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+
+<div class="p-4 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 fw-bold display-6 fst-italic" style="color: #FFF8E1;">Translate From Arabic To German</h1>
+  </div>
+
+
+
+
+
+<div>
+  <div class="pt-3 ps-3 pb-1 rounded-3" style="background: linear-gradient(135deg, #9e8f8f, #b3a5a5, #d6cfcf);">
+    <h2 class="text-light">Write And Translate <span style="color: #FFB74D;">Press Here</span></h2> 
+       <button style="background-color: #F5F5DC;" class="btn text-dark mb-3 copybtn3" type="button" data-bs-toggle="modal" data-bs-target="#myModal2">Copy</button>
+      <button class="btn rounded-pill py-0 px-4 copiedbtn3 ms-5" style="background-color: #FFB74D; display: none; margin-top: -10px;">Copied!</button>
+      <form action="/action_page.php" class="pe-3">
+  <textarea id="w3review" name="w3review" rows="4" cols="50" class="pt-3 form-control mt-3">     Translate:</textarea>
+  <br>
+</form>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+<div class="w-100" style="background-image: url(images/scrollimg.jpg); background-attachment: fixed; height: 500px; background-size: cover;"></div>
+
+
+
+
+<div class="pb-3 pt-4" style="background-color: #D7CCC8;"></div>
+
+
+
+<div class="p-4 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 pt-2 pb-2 fw-bold display-6 fst-italic" style="color: #FFF8E1;">Awaken Your Senses</h1>
+  </div>
+
+
+<div class="mt-5 container">
+<div class="row justify-content-center">
+  <div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto mb-4" style="width: 380px;">
+    <img class="rounded m-auto pt-2 " src="images/Espresso.jpg" alt="#" style="height: 330px; width: 96%; object-fit: cover;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Cappuccino</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Perfectly balanced coffee & milk with a creamy foam.</p>
+    </div>
+    </div>
+  </div>
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto mb-4" style="width: 380px;">
+    <img class="rounded m-auto pt-2" src="images/Mocha.jpg" alt="#" style="height: 330px; width: 96%;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Iced Latte</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Refreshing iced latte with smooth layers of coffee and milk.</p>
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto " style="width: 380px;">
+    <img class="rounded m-auto pt-2" src="images/HotChocolate.jpg" alt="#" style="height: 330px; width: 96%;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Hot Chocolate</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Rich, creamy hot chocolate topped with marshmallows.</p>
+    </div>
+  </div>
+  </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="mt-5 container">
+<div class="row justify-content-center">
+  <div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto mb-4" style="width:380px">
+    <img class="rounded m-auto pt-2" src="images/milkshake.png" alt="#" style="height: 330px; width: 96%; object-fit: cover;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Chocolate Milkshake</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">A creamy blend of rich chocolate and smooth ice cream.</p>
+    </div>
+    </div>
+  </div>
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto mb-4" style="width:380px">
+    <img class="rounded m-auto pt-2" src="images/Cheesecake.jpg" alt="#" style="height: 330px; width: 96%;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Classic Cheesecake</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Velvety cheesecake with a buttery crust and luscious topping.</p>
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto " style="width:380px">
+    <img class="rounded m-auto pt-2" src="images/pexels-withoguz-25639472.jpg" alt="#" style="height: 330px; width: 96%; object-fit: cover;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Fudgy Brownie</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">A chocolate lover’s dream – fudgy, moist, and irresistible.</p>
+    </div>
+  </div>
+  </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="mt-5 container" style="padding-bottom: 80px;">
+<div class="row justify-content-center row-gap-custom" style="gap: 100px;">
+  <div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto " style="width:380px">
+    <img class="rounded m-auto pt-2" src="images/pexels-ali-dashti-506667798-27359377.jpg" alt="#" style="height: 330px; width: 96%;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Choco Lava Brownie</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Warm brownie topped with ice cream and rich chocolate sauce.</p>
+    </div>
+    </div>
+  </div>
+  
+
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-6">
+  <div class="card card-shadow card-after mx-auto" style="width:380px">
+    <img class="rounded m-auto pt-2" src="images/Waffles.jpg" alt="#" style="height: 330px; width: 96%;">
+    <div class="card-body">
+      <h4 class="card-title" style="color: #bf6e28;">Nutella Waffles</h4>
+      <div class="text-end">
+      <a href="#" class="btn me-4" style="background-color: #fda41d;">Get Price</a>
+    </div>
+      <p class="card-text mt-2">Freshly baked waffles layered with smooth, creamy Nutella.</p>
+    </div>
+  </div>
+  </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="w-100" style="background-image: url(images/scrollimg.jpg); background-attachment: fixed; height: 500px; background-size: cover;"></div>
+ 
+
+
+
+
+
+
+<div class="pb-3 pt-3" style="background-color: #D7CCC8;">
+<hr class="m-auto">
+</div>
+
+
+
+
+
+
+
+<div class="p-3 text-center rounded-2" style="background-color: #4E342E;">
+    <h1 class="m-0 pt-1 pb-1 fw-bold display-6 fst-italic" style="color: #FFF8E1;">In Honor of Those Who Made It Possible</h1>
+  </div>
+
+
+
+
+<div class="container" style="margin-top: 88px; padding-bottom: 80px;">
+<div class="row justify-content-center g-0">
+<div class="col-lg-4 col-md-4 col-sm-12">
+  <div class="card img-fluid rounded-5 bg-secondary mx-auto div-thanks mb-4" style="width:320px; white-space: nowrap;">
+    <img src="images/person1.jpg" alt="#" class="w-100 rounded-5" style="height: 330px;">
+    <div class="card-img-overlay rounded-5 d-flex flex-column justify-content-between" style="background-color: rgba(0, 0, 0, 0.5);">
+      <div class="movingdiv-thanks">
+      <h4 class="card-title fs-5 fst-italic" style="color: #F5F5DC;">All Thanks And Appreciation</h4>
+      <p class="card-text fst-italic text-warning"><i class="fas fa-clock" style="color: #FFD700;"></i> June 22, 2025</p>
+      </div>
+      <div class="notmoving-div">
+    <img src="images/person1.jpg" alt="#" class="rounded-pill" style="width: 88px; height: 104px;">
+    <br>
+    <span class="text-light">Eng.Salem Mohamed</span>
+    <br>
+    <span class="text-light">Director Of UI/UX</span>
+    </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-12">
+  <div class="card img-fluid rounded-5 bg-secondary mx-auto div-thanks mb-4" style="width:320px; white-space: nowrap;">
+    <img src="images/person (2).jpg" alt="#" class="w-100 rounded-5" style="height: 330px;">
+    <div class="card-img-overlay rounded-5 d-flex flex-column justify-content-between" style="background-color: rgba(0, 0, 0, 0.5);">
+      <div class="movingdiv-thanks">
+      <h4 class="card-title fs-5 fst-italic" style="color: #F5F5DC;">All Thanks And Appreciation</h4>
+      <p class="card-text fst-italic text-warning"><i class="fas fa-clock" style="color: #FFD700;"></i> June 22, 2025</p>
+      </div>
+      <div class="notmoving-div">
+    <img src="images/person (2).jpg" alt="#" class="rounded-pill" style="width: 88px; height: 104px;">
+    <br>
+    <span class="text-light">Eng.Mohamed Hady</span>
+    <br>
+    <span class="text-light">Content Creator</span>
+    </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="col-lg-4 col-md-4 col-sm-12">
+  <div class="card img-fluid rounded-5 bg-secondary mx-auto div-thanks mb-4" style="width:320px; white-space: nowrap;">
+    <img src="images/person (3).jpg" alt="#" class="w-100 rounded-5" style="height: 330px;">
+    <div class="card-img-overlay rounded-5 d-flex flex-column justify-content-between" style="background-color: rgba(0, 0, 0, 0.5);">
+      <div class="movingdiv-thanks">
+      <h4 class="card-title fs-5 fst-italic" style="color: #F5F5DC;">All Thanks And Appreciation</h4>
+      <p class="card-text fst-italic text-warning"><i class="fas fa-clock" style="color: #FFD700;"></i> June 22, 2025</p>
+      </div>
+      <div class="notmoving-div">
+    <img src="images/person (3).jpg" alt="#" class="rounded-pill" style="width: 88px; height: 104px;">
+    <br>
+    <span class="text-light">Eng.Amgad Fathy</span>
+    <br>
+    <span class="text-light">Web Developer</span>
+    </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+<h2 class="text-center" style="padding-bottom: 92px; color: #4E342E;">Café News</h2>
+
+
+
+
+
+
+
+<div class="container">
+<div class="card card-shadow card-hover" style="margin-bottom: 38px;">
+  <div class="row g-0 h-100">
+    <div class="col-md-8 ordered-div">
+       <div class="card-body ms-2">
+        <h5 class="card-title fst-italic fs-2" style="color: #A67C52;">Podcast Title</h5>
+        <p class="card-text text-secondary m-0">Mon,May 25th 2020</p>
+        <div class="progress ms-2 my-2" style="width: 11%; height: 2%;">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning progressbars" style="width: 30%;"></div>
+        </div> 
+        <p class="card-text">At Our Café, Passion Goes Beyond Serving Coffee; It’s About Creating A Warm And Welcoming Space Where Every Detail Matters. From The Aroma Of Freshly Brewed Coffee To The Comfort Of Our Cozy Corners, We Strive To Offer More Than Just A Drink — We Deliver An Experience. Our Menu Brings Together Handcrafted Beverages And Freshly Prepared Treats, Blending Classic Flavors With Creative Twists To Delight Every Taste. Whether You’re Here For A Quick Break, A Productive Work Session, Or A Relaxing Moment With Friends, Our Café Is Designed To Make Every Visit Special. Stay Connected With Us For Seasonal Specials, New Creations, And Community Events That Add A Unique Flavor To Your Day.</p>
+       <div class="pt-5">
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-microphone pe-1"></i>Podcast</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="far fa-clock pe-1"></i>43 mins</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-play pe-1"></i>Play Episode</button>
+       </div>
+      </div>
+    </div>
+    <div class="col-md-4 div-img-hover1">
+      <img src="images/wa (3).jpg" class="img-fluid h-100" alt="#">
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="container">
+<div class="card card-shadow card-hover" style="margin-bottom: 38px;">
+  <div class="row g-0 h-100">
+    <div class="col-md-4 div-img-hover2">
+      <img src="images/wa (7).jpg" class="img-fluid h-100" alt="#" >
+    </div>
+    <div class="col-md-8 ordered-div">
+       <div class="card-body">
+        <h5 class="card-title fst-italic fs-2" style="color: #A67C52;">Podcast Title</h5>
+        <p class="card-text text-secondary m-0">Mon,May 25th 2020</p>
+        <div class="progress ms-2 my-2" style="width: 11%; height: 2%;">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning progressbars" style="width: 30%;"></div>
+        </div> 
+        <p class="card-text">At Our Café, Passion Goes Beyond Serving Coffee; It’s About Creating A Warm And Welcoming Space Where Every Detail Matters. From The Aroma Of Freshly Brewed Coffee To The Comfort Of Our Cozy Corners, We Strive To Offer More Than Just A Drink — We Deliver An Experience. Our Menu Brings Together Handcrafted Beverages And Freshly Prepared Treats, Blending Classic Flavors With Creative Twists To Delight Every Taste. Whether You’re Here For A Quick Break, A Productive Work Session, Or A Relaxing Moment With Friends, Our Café Is Designed To Make Every Visit Special. Stay Connected With Us For Seasonal Specials, New Creations, And Community Events That Add A Unique Flavor To Your Day.</p>
+       <div class="pt-5">
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-microphone pe-1"></i>Podcast</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="far fa-clock pe-1"></i>43 mins</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-play pe-1"></i>Play Episode</button>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+<div class="container">
+<div class="card card-shadow card-hover" style="margin-bottom: 38px;">
+  <div class="row g-0 h-100">
+    <div class="col-md-8 ordered-div">
+       <div class="card-body ms-2">
+        <h5 class="card-title fst-italic fs-2" style="color: #A67C52;">Podcast Title</h5>
+        <p class="card-text text-secondary m-0">Mon,May 25th 2020</p>
+        <div class="progress ms-2 my-2" style="width: 11%; height: 2%;">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning progressbars" style="width: 30%;"></div>
+        </div> 
+        <p class="card-text">At Our Café, Passion Goes Beyond Serving Coffee; It’s About Creating A Warm And Welcoming Space Where Every Detail Matters. From The Aroma Of Freshly Brewed Coffee To The Comfort Of Our Cozy Corners, We Strive To Offer More Than Just A Drink — We Deliver An Experience. Our Menu Brings Together Handcrafted Beverages And Freshly Prepared Treats, Blending Classic Flavors With Creative Twists To Delight Every Taste. Whether You’re Here For A Quick Break, A Productive Work Session, Or A Relaxing Moment With Friends, Our Café Is Designed To Make Every Visit Special. Stay Connected With Us For Seasonal Specials, New Creations, And Community Events That Add A Unique Flavor To Your Day.</p>
+       <div class="pt-5">
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-microphone pe-1"></i>Podcast</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="far fa-clock pe-1"></i>43 mins</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-play pe-1"></i>Play Episode</button>
+       </div>
+      </div>
+    </div>
+    <div class="col-md-4 div-img-hover1">
+      <img src="images/wa (2).jpg" class="img-fluid h-100" alt="#" >
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="container">
+<div class="card card-shadow card-hover" style="margin-bottom: 120px;">
+  <div class="row g-0 h-100">
+    <div class="col-md-4 div-img-hover2">
+      <img src="images/wa (6).jpg" class="img-fluid h-100" alt="#" >
+    </div>
+    <div class="col-md-8 ordered-div">
+       <div class="card-body">
+        <h5 class="card-title fst-italic fs-2" style="color: #A67C52;">Podcast Title</h5>
+        <p class="card-text text-secondary m-0">Mon,May 25th 2020</p>
+        <div class="progress ms-2 my-2" style="width: 11%; height: 2%;">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning progressbars" style="width: 30%;"></div>
+        </div> 
+        <p class="card-text">At Our Café, Passion Goes Beyond Serving Coffee; It’s About Creating A Warm And Welcoming Space Where Every Detail Matters. From The Aroma Of Freshly Brewed Coffee To The Comfort Of Our Cozy Corners, We Strive To Offer More Than Just A Drink — We Deliver An Experience. Our Menu Brings Together Handcrafted Beverages And Freshly Prepared Treats, Blending Classic Flavors With Creative Twists To Delight Every Taste. Whether You’re Here For A Quick Break, A Productive Work Session, Or A Relaxing Moment With Friends, Our Café Is Designed To Make Every Visit Special. Stay Connected With Us For Seasonal Specials, New Creations, And Community Events That Add A Unique Flavor To Your Day.</p>
+       <div class="pt-5">
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-microphone pe-1"></i>Podcast</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="far fa-clock pe-1"></i>43 mins</button>
+       <button class="btn threebuttons" style="background-color: #F5F5DC;"><i class="fas fa-play pe-1"></i>Play Episode</button>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+<div class="container-4icons" style="padding-bottom: 100px;">
+<div class="row justify-content-center">
+<div class="col-lg-3 col-md-4 col-sm-6">
+<div class="card mx-auto card-shadow border-dark border-1 mb-3 allcard-hover rounded-4" style="width: 12rem;">
+  <div class="card-body text-center">
+    <h5 class="card-title" style="color: #3D5A40;">Whatsapp</h5>
+    <img src="images/icons8-whatsapp-94.png" class="py-2" alt="#" style=" filter: drop-shadow(0px 0px 1px rgba(0,0,0));">
+    <a href="#" class="card-link d-block text-decoration-none" style="color: #D35400;">Chat Now</a>
+  </div>
+</div>
+</div>
+
+
+<div class="col-lg-3 col-md-4 col-sm-6">
+<div class="card mx-auto card-shadow border-dark border-1 mb-3 allcard-hover rounded-4" style="width: 12rem;">
+  <div class="card-body text-center">
+    <h5 class="card-title" style="color: #3D5A40;">Instagram</h5>
+    <img src="images/icons8-instagram-94.png" class="py-2" alt="#">
+    <a href="#" class="card-link d-block text-decoration-none" style="color: #D35400;">View Posts</a>
+  </div>
+</div>
+</div>
+
+
+
+<div class="col-lg-3 col-md-4 col-sm-6">
+<div class="card mx-auto card-shadow border-dark border-1 mb-3 allcard-hover rounded-4" style="width: 12rem;">
+  <div class="card-body text-center">
+    <h5 class="card-title" style="color: #3D5A40;">LinkedIn</h5>
+    <img src="images/icons8-linkedin-94.png" class="py-2" alt="#" style=" filter: drop-shadow(0px 0px 1px rgba(0,0,0));">
+    <a href="#" class="card-link d-block text-decoration-none" style="color: #D35400;">Connect Here</a>
+  </div>
+</div>
+</div>
+
+
+
+<div class="col-lg-3 col-md-4 col-sm-6">
+<div class="card mx-auto card-shadow border-dark border-1 mb-3 allcard-hover rounded-4" style="width: 12rem;">
+  <div class="card-body text-center">
+    <h5 class="card-title" style="color: #3D5A40;">Twitter</h5>
+    <img src="images/icons8-twitter-squared-94.png" class="py-2" alt="#" style=" filter: drop-shadow(0px 0px 1px rgba(0,0,0));">
+    <a href="#" class="card-link d-block text-decoration-none" style="color: #D35400;">See Updates</a>
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="w-100 pt-5 d-none d-md-block" style="min-height: 500px; background-color: #222222;">
+         <hr class="w-100" style="height: 1px; color: #ddd;">
+
+
+
+
+  <div class="container py-4">
+        <div class="row">
+       <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span class="ms-2" style="color: #FFF8E1;">About Café</span>
+      </div>
+       <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span class="ms-2" style="color: #FFF8E1;">Menu & Offers</span>
+      </div>
+       <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span class="ms-2" style="color: #FFF8E1;">Our Vision</span>
+      </div>
+      </div>
+      </div> 
+
+
+
+ <hr class="w-100" style="height: 1px; color: #ddd;">
+
+
+<div class="container py-2">
+<div class="row">
+<div class="col-lg-4 col-md-4 col-sm-12 text-center">
+<div>
+  <p style="color: #CCCCCC;">Phone : 000-000-000</p>
+  <p style="color: #CCCCCC;">Address : EGYPT</p>
+  <p style="color: #CCCCCC;">Opening Hours : 8:00 AM – 11:00 PM</p>
+</div>
+
+</div>
+<div class="col-lg-4 col-md-4 col-sm-12 text-center">
+<div>
+  <p style="color: #E6A93C;">Locate Our Café</p>
+  <p style="color: #E6A93C;">Explore Menu</p>
+  <p style="color: #E6A93C;">Where Freshness Meets Quality</p>
+</div>
+</div>
+<div class="col-lg-4 col-md-4 col-sm-12 text-center">
+<div>
+  <p style="color: #CCCCCC;">Experience Our Best Services</p>
+  <p style="color: #CCCCCC;">Quality in Every Cup & Service</p>
+  <p style="color: #CCCCCC;">Enjoy Every Sip, Savor Every Moment</p>
+</div>
+</div>
+</div>
+</div>
+
+
+<hr class="w-100" style="height: 1px; color: #ddd;">
+
+
+<div class="fs-4 d-flex justify-content-center align-items-center text-center" style="line-height: 50px; color: #E6A93C;">
+  <span>&copy; 2025 CoffeeExpress. All Rights Reserved. Designed By Mo Salah.</span>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="w-100 pt-5 d-block d-md-none" style="min-height: 500px; background-color: #222222;">
+
+
+         <hr class="w-100" style="height: 1px; color: #ddd;">
+
+
+ <div class="py-2">
+        <div class="row">
+       <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span style="color: #FFF8E1;" class="ms-2 d-block fs-2 fw-bold">About Café</span>
+        <p style="color: #CCCCCC;">Phone : 000-000-000</p>
+        <p style="color: #CCCCCC;">Address : EGYPT</p>
+        <p style="color: #CCCCCC;">Opening Hours : Mon–Fri 8:00 AM – 11:00 PM</p>
+      </div>
+<hr class="w-100" style="height: 1px; color: #ddd;">
+
+      <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span style="color: #FFF8E1;" class="ms-2 d-block fs-2 fw-bold">Menu & Offers</span>   
+      <p style="color: #E6A93C;">Locate Our Café</p>
+      <p style="color: #E6A93C;">Explore Menu</p>
+      <p style="color: #E6A93C;">Where Freshness Meets Quality</p>
+      </div>
+<hr class="w-100" style="height: 1px; color: #ddd;">
+
+       <div class="col-lg-4 col-md-4 col-sm-12 text-center">
+      <img src="images/logo2.jpeg" alt="#" width="100" height="100" style="border-radius: 40%;">
+      <span style="color: #FFF8E1;" class="ms-2 d-block fs-2 fw-bold">Our Vision</span>
+        <p style="color: #CCCCCC;">Experience Our Best Services</p>
+        <p style="color: #CCCCCC;">Quality in Every Cup & Service</p>
+        <p style="color: #CCCCCC;">Enjoy Every Sip, Savor Every Moment</p>
+      </div>
+<hr class="w-100" style="height: 1px; color: #ddd;">
+
+
+
+
+<div class="fs-4 d-flex justify-content-center align-items-center text-center py-1" style="color: #E6A93C;">
+  <span>&copy; 2025 CoffeeExpress. All Rights Reserved. Designed By Mo Salah.</span>
+</div>
+</div>
+</div> 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- The Modal -->
+<div class="modal fade" id="myModal1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header border-bottom-0">
+        <h4 class="modal-title fst-italic fs-2">Log in</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+  <form action="/action_page.php">
+    <div class="mb-3 mt-3">
+      <label for="email" class="mb-2">Email address</label>
+      <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+    </div>
+    <div class="mb-3">
+      <label for="pwd" class="mb-2">Password</label>
+      <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd">
+    </div>
+    <div class="form-check mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember"> Remember me
+      </label>
+    </div>
+    <button type="submit" class="btn btn-warning w-100">Log in</button>
+  </form>
+</div>
+      </div>
+    </div>
+</div>
+
+
+    
+
+<!-- The Modal -->
+<div class="modal" id="myModal2">
+  <div class="modal-dialog modal-sm">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title" style="color: #4E342E;">Café</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        the message copied
+      </div>
+      
+
+      <!-- Modal footer -->
+      <div class="modal-footer border-top-0">
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+      </div>
+
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script> 
+</body>
+</html>
